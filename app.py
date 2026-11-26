@@ -9,7 +9,7 @@ from src.vectorstore import ingest_file, count_chunks, clear_collection
 from src.rag import answer_question
 from src.logger import logger
 
-st.set_page_config(page_title="Enterprise Knowledge Assistant", page_icon="📚", layout="wide")
+st.set_page_config(page_title="Sourced: Knowledge Assistant", page_icon="📚", layout="wide")
 
 
 def explain_error(error):
@@ -69,7 +69,7 @@ with st.sidebar:
 
 
 # ---------- Main area: chat ----------
-st.title("📚 Knowledge Assistant - [POC]")
+st.title("📚 Sourced: Knowledge Assistant (POC)")
 st.caption("Ask questions about your documents. Every answer cites its sources, "
            "and the assistant says so when the answer isn't in the documents.")
 

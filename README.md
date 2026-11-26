@@ -1,4 +1,4 @@
-# 📚 Enterprise Knowledge Assistant (RAG)
+# 📚 Sourced: Knowledge Assistant (RAG POC)
 
 > Ask questions about company documents and get source-cited answers in seconds.
 > When the answer isn't in the documents, the assistant says so instead of guessing.

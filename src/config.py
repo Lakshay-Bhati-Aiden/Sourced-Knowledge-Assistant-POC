@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 from dotenv import load_dotenv
 
 #Read the .env file and load it's value as environment variables
@@ -18,7 +19,8 @@ EMBEDDING_MODEL = "text-embedding-3-small"  #Model used for generating embedding
 CHAT_MODEL = "gpt-4o-mini"                      #Model used for chat completions
 
 # --- Storage ---
-CHROMA_DIR = "chroma_db"            #Directory where the Chroma vector database will be stored
+PROJECT_ROOT = Path(__file__).resolve().parent.parent   # the project folder
+CHROMA_DIR = str(PROJECT_ROOT / "chroma_db")            # always the same database, wherever you run from
 COLLECTION_NAME = "knowledge_base"      #Name of the collection in the Chroma vector database
 
 if __name__ == "__main__":
